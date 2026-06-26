@@ -1,0 +1,269 @@
+
+<h2 class="sr-only">Orari settimanali L'Anonimo – Test con 4° pizzaiolo full-time sera e extra weekend</h2>
+<style>
+:root{
+  --b50:#E6F1FB;--b200:#85B7EB;--b600:#185FA5;--b800:#0C447C;
+  --t50:#E1F5EE;--t200:#5DCAA5;--t600:#0F6E56;--t800:#085041;
+  --a50:#FAEEDA;--a200:#EF9F27;--a600:#854F0B;--a800:#633806;
+  --p50:#EEEDFE;--p200:#AFA9EC;--p600:#534AB7;--p800:#3C3489;
+  --g50:#F1EFE8;--g100:#D3D1C7;--g600:#5F5E5A;--g800:#444441;
+  --r50:#FCEBEB;--r200:#F09595;--r600:#A32D2D;--r800:#791F1F;
+  --or50:#FFF3E0;--or600:#E65100;
+}
+.w{padding:1.25rem 0 2rem;max-width:680px}
+.ptitle{font-size:18px;font-weight:500;color:var(--color-text-primary);margin:0 0 4px}
+.psub{font-size:12.5px;color:var(--color-text-secondary);margin:0 0 1rem;line-height:1.5}
+.tabs{display:flex;gap:6px;margin-bottom:1rem;flex-wrap:wrap}
+.tbtn{padding:5px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-secondary);background:transparent;cursor:pointer;font-size:12.5px;font-weight:500;color:var(--color-text-secondary)}
+.tbtn:hover{background:var(--color-background-secondary)}
+.tbtn.on{background:var(--color-text-primary);color:var(--color-background-primary);border-color:transparent}
+.dbox{padding:9px 13px;background:var(--color-background-secondary);border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-tertiary);font-size:12.5px;color:var(--color-text-secondary);margin-bottom:.9rem;line-height:1.5}
+.dbox b{color:var(--color-text-primary);font-weight:500}
+.leg{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:.9rem}
+.li{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--color-text-secondary)}
+.ld{width:9px;height:9px;border-radius:50%}
+.twrap{overflow-x:auto;margin-bottom:1rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:11.5px}
+th{padding:6px 7px;text-align:center;font-weight:500;font-size:11px;color:var(--color-text-secondary);border-bottom:0.5px solid var(--color-border-secondary);background:var(--color-background-secondary)}
+th.th1{color:var(--b800);background:var(--b50)}
+th.th2{color:var(--t800);background:var(--t50)}
+th.th3{color:var(--a800);background:var(--a50)}
+th.th4{color:var(--p800);background:var(--p50)}
+th.th5{color:var(--g800);background:var(--g50)}
+th.thl{text-align:left}
+td{padding:6px 7px;border-bottom:0.5px solid var(--color-border-tertiary);vertical-align:middle}
+tr.rp td{background:var(--color-background-primary)}
+tr.rc td{background:var(--color-background-secondary)}
+tr.scr td{background:var(--or50)!important}
+tr.boost td{background:#F3F0FE!important}
+.dl{font-weight:500;font-size:12px;color:var(--color-text-primary)}
+.sb{display:inline-block;padding:2px 6px;border-radius:var(--border-radius-md);font-size:10.5px;font-weight:500}
+.sp{background:var(--a50);color:var(--a800)}
+.sc{background:var(--b50);color:var(--b800)}
+.ch{display:inline-block;padding:2px 7px;border-radius:var(--border-radius-md);font-size:10.5px;font-weight:500;font-family:var(--font-mono);white-space:nowrap}
+.c1{background:var(--b50);color:var(--b800)}
+.c2{background:var(--t50);color:var(--t800)}
+.c3{background:var(--a50);color:var(--a800)}
+.c4{background:var(--p50);color:var(--p800)}
+.c5{background:var(--g50);color:var(--g800)}
+.c5e{background:var(--g50);color:var(--g600);font-size:10px;border:0.5px dashed var(--g100)}
+.mt{text-align:center;color:var(--color-border-secondary);font-size:12px}
+.scr-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:var(--border-radius-md);background:var(--or50);color:var(--or600);font-size:10px;font-weight:500;border:0.5px solid #FFB74D}
+.b3{display:inline-flex;align-items:center;gap:4px;padding:2px 6px;border-radius:var(--border-radius-md);background:#F3F0FE;color:var(--p600);font-size:10px;font-weight:500}
+.hgrid{display:grid;gap:8px;margin-bottom:1rem}
+.hcard{border-radius:var(--border-radius-lg);padding:10px 13px;border:0.5px solid var(--color-border-tertiary);display:flex;align-items:center;gap:12px}
+.hcard.c1x{background:var(--b50);border-color:var(--b200)}
+.hcard.c2x{background:var(--t50);border-color:var(--t200)}
+.hcard.c3x{background:var(--a50);border-color:var(--a200)}
+.hcard.c4x{background:var(--p50);border-color:var(--p200)}
+.hcard.c5x{background:var(--g50);border-color:var(--g100)}
+.hlbl{font-size:11px;font-weight:500;margin-bottom:2px}
+.c1x .hlbl{color:var(--b800)}
+.c2x .hlbl{color:var(--t800)}
+.c3x .hlbl{color:var(--a800)}
+.c4x .hlbl{color:var(--p800)}
+.c5x .hlbl{color:var(--g800)}
+.hnum{font-size:19px;font-weight:500;color:var(--color-text-primary)}
+.hd{font-size:11.5px;margin-left:3px}
+.dok{color:#3B6D11}
+.dov{color:var(--r600)}
+.dun{color:var(--color-text-secondary)}
+.htgt{font-size:11px;color:var(--color-text-secondary)}
+.hbar{height:3px;border-radius:2px;background:var(--color-border-tertiary);margin-top:6px;width:80px;overflow:hidden;flex-shrink:0}
+.hbf{height:100%;border-radius:2px}
+.bok{background:var(--t200)}
+.bov{background:var(--r600)}
+.bun{background:var(--g100)}
+.stitle{font-size:15px;font-weight:500;color:var(--color-text-primary);margin:1.5rem 0 .75rem;padding-top:1.25rem;border-top:0.5px solid var(--color-border-tertiary)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:1rem}
+.ccard{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:12px;font-size:12px}
+.ccard.rec{border:1.5px solid var(--p200);background:var(--p50)}
+.cctitle{font-weight:500;font-size:13px;color:var(--color-text-primary);margin-bottom:8px}
+.crow{display:flex;justify-content:space-between;align-items:center;padding:3px 0;border-bottom:0.5px solid var(--color-border-tertiary)}
+.crow:last-child{border:none}
+.clbl{color:var(--color-text-secondary);font-size:11px}
+.cval{font-size:11.5px;font-weight:500;color:var(--color-text-primary)}
+.cval.ok{color:#3B6D11}
+.cval.warn{color:var(--r600)}
+.cval.mid{color:var(--a600)}
+.rbox{background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:13px;margin-bottom:8px}
+.rtitle{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:5px}
+.rbody{font-size:12.5px;color:var(--color-text-secondary);line-height:1.6}
+.rbody b{color:var(--color-text-primary);font-weight:500}
+.p1note{display:flex;gap:8px;align-items:flex-start;padding:10px 13px;background:var(--b50);border-radius:var(--border-radius-md);border:0.5px solid var(--b200);font-size:12px;color:var(--b800);margin-bottom:.9rem}
+</style>
+
+<div class="w">
+<p class="ptitle">Orari L'Anonimo — Test team allargato</p>
+<p class="psub">~250 pizze/servizio · Pranzo 9–15 (1°) / 10–14:30 (2°) · Cena sett+dom: 17–24 · Ven–Sab: 17–01 · <b>Giovedì sera: tutti presenti (scrocchiarella)</b></p>
+
+<div class="p1note">
+  <i class="ti ti-tools" style="font-size:16px;margin-top:1px;flex-shrink:0" aria-hidden="true"></i>
+  <span>Il pizzaiolo 1 gestisce anche magazzino, ordini e turni: nei giorni senza pranzo ha il pomeriggio per le attività operative. Liberarlo dalle serate infrasettimanali è il vantaggio principale del 4° elemento.</span>
+</div>
+
+<div class="tabs">
+  <button class="tbtn on" onclick="show('A')">Test 1 — P4 full-time sera (40h)</button>
+  <button class="tbtn" onclick="show('B')">Test 2 — P4 + P5 extra weekend (10h)</button>
+  <button class="tbtn" onclick="show('C')">Confronto e raccomandazione</button>
+</div>
+
+<div id="tab-A">
+<div class="dbox">P4 lavora <b>esclusivamente le sere</b>, mart–sab, turni da 8h (include mise en place) = <b>40h esatte</b>, stacca in orario. P1 è finalmente libero dalle sere infrasettimanali. Giovedì tutti e quattro presenti per la scrocchiarella.</div>
+<div class="leg">
+  <div class="li"><div class="ld" style="background:var(--b600)"></div>P1 – Responsabile</div>
+  <div class="li"><div class="ld" style="background:var(--t600)"></div>P2</div>
+  <div class="li"><div class="ld" style="background:var(--a600)"></div>P3</div>
+  <div class="li"><div class="ld" style="background:var(--p600)"></div>P4 – Full-time sera</div>
+  <div class="li"><div class="ld" style="background:#E65100;border-radius:2px"></div>Gio scrocchiarella (tutti)</div>
+  <div class="li"><div class="ld" style="background:var(--p200);border-radius:2px"></div>Ven rinforzato (3 piz.)</div>
+</div>
+<div class="twrap">
+<table>
+<colgroup><col style="width:52px"><col style="width:80px"><col><col><col><col></colgroup>
+<thead><tr><th class="thl">Giorno</th><th class="thl">Servizio</th><th class="th1">P1</th><th class="th2">P2</th><th class="th3">P3</th><th class="th4">P4</th></tr></thead>
+<tbody>
+<tr class="rp"><td class="dl">Lun</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">9:00–15:00</span></td><td><span class="ch c2">10:00–14:30</span></td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rp"><td class="dl">Mar</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">10:00–14:30</span></td><td><span class="ch c2">9:00–15:00</span></td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rc"><td></td><td><span class="sb sc">Cena</span></td><td class="mt">—</td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td></tr>
+<tr class="rp"><td class="dl">Mer</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">9:00–15:00</span></td><td><span class="ch c2">10:00–14:30</span></td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rc"><td></td><td><span class="sb sc">Cena</span></td><td class="mt">—</td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td></tr>
+<tr class="rp"><td class="dl">Gio</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">10:00–14:30</span></td><td><span class="ch c2">9:00–15:00</span></td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="scr"><td></td><td><span class="sb sc">Cena</span><div class="scr-badge" style="margin-top:3px"><i class="ti ti-star" style="font-size:10px" aria-hidden="true"></i>scrocchiarella — tutti</div></td><td><span class="ch c1">17:00–24:00</span></td><td><span class="ch c2">17:00–24:00</span></td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td></tr>
+<tr class="rp"><td class="dl">Ven</td><td><span class="sb sp">Pranzo</span></td><td class="mt">—</td><td><span class="ch c2">9:00–15:00</span></td><td><span class="ch c3">10:00–14:30</span></td><td class="mt">—</td></tr>
+<tr class="boost"><td></td><td><span class="sb sc">Cena</span><div class="b3" style="margin-top:3px"><i class="ti ti-flame" style="font-size:10px" aria-hidden="true"></i>3 pizzaioli</div></td><td><span class="ch c1">17:00–01:00</span></td><td class="mt">—</td><td><span class="ch c3">17:00–01:00</span></td><td><span class="ch c4">17:00–01:00</span></td></tr>
+<tr class="rc"><td class="dl">Sab</td><td><span class="sb sc">Cena</span></td><td class="mt">—</td><td><span class="ch c2">17:00–01:00</span></td><td class="mt">—</td><td><span class="ch c4">17:00–01:00</span></td></tr>
+<tr class="rc"><td class="dl">Dom</td><td><span class="sb sc">Cena</span></td><td><span class="ch c1">17:00–24:00</span></td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td class="mt">—</td></tr>
+</tbody></table>
+</div>
+<div class="hgrid" style="grid-template-columns:repeat(4,minmax(0,1fr))" id="hA"></div>
+<div class="dbox" style="margin-top:.5rem"><b>Copertura: 100%</b> — nessun servizio in monopresidio. Venerdì sera 3 pizzaioli per ~250 pizze. P1 ha il pomeriggio libero nei giorni senza pranzo per gestione e ordini.</div>
+</div>
+
+<div id="tab-B" style="display:none">
+<div class="dbox">Stesso team di 4 + <b>P5 extra a chiamata</b> (contratto 10h/sett), lavora solo il <b>picco serale 19:00–23:00</b> di venerdì e sabato. Non è presente il giovedì (non assunto, solo chiamata). Ideale per non dover pagare la serata intera.</div>
+<div class="leg">
+  <div class="li"><div class="ld" style="background:var(--b600)"></div>P1</div>
+  <div class="li"><div class="ld" style="background:var(--t600)"></div>P2</div>
+  <div class="li"><div class="ld" style="background:var(--a600)"></div>P3</div>
+  <div class="li"><div class="ld" style="background:var(--p600)"></div>P4 – Full-time sera</div>
+  <div class="li"><div class="ld" style="background:var(--g800)"></div>P5 – Extra a chiamata (19–23)</div>
+</div>
+<div class="twrap">
+<table>
+<colgroup><col style="width:52px"><col style="width:80px"><col><col><col><col><col></colgroup>
+<thead><tr><th class="thl">Giorno</th><th class="thl">Servizio</th><th class="th1">P1</th><th class="th2">P2</th><th class="th3">P3</th><th class="th4">P4</th><th class="th5">P5</th></tr></thead>
+<tbody>
+<tr class="rp"><td class="dl">Lun</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">9:00–15:00</span></td><td><span class="ch c2">10:00–14:30</span></td><td class="mt">—</td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rp"><td class="dl">Mar</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">10:00–14:30</span></td><td><span class="ch c2">9:00–15:00</span></td><td class="mt">—</td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rc"><td></td><td><span class="sb sc">Cena</span></td><td class="mt">—</td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td><td class="mt">—</td></tr>
+<tr class="rp"><td class="dl">Mer</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">9:00–15:00</span></td><td><span class="ch c2">10:00–14:30</span></td><td class="mt">—</td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="rc"><td></td><td><span class="sb sc">Cena</span></td><td class="mt">—</td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td><td class="mt">—</td></tr>
+<tr class="rp"><td class="dl">Gio</td><td><span class="sb sp">Pranzo</span></td><td><span class="ch c1">10:00–14:30</span></td><td><span class="ch c2">9:00–15:00</span></td><td class="mt">—</td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="scr"><td></td><td><span class="sb sc">Cena</span><div class="scr-badge" style="margin-top:3px"><i class="ti ti-star" style="font-size:10px" aria-hidden="true"></i>scrocchiarella — tutti (assunti)</div></td><td><span class="ch c1">17:00–24:00</span></td><td><span class="ch c2">17:00–24:00</span></td><td><span class="ch c3">17:00–24:00</span></td><td><span class="ch c4">17:00–24:00</span></td><td class="mt">—</td></tr>
+<tr class="rp"><td class="dl">Ven</td><td><span class="sb sp">Pranzo</span></td><td class="mt">—</td><td><span class="ch c2">9:00–15:00</span></td><td><span class="ch c3">10:00–14:30</span></td><td class="mt">—</td><td class="mt">—</td></tr>
+<tr class="boost"><td></td><td><span class="sb sc">Cena</span><div class="b3" style="margin-top:3px"><i class="ti ti-flame" style="font-size:10px" aria-hidden="true"></i>4 piz. al picco</div></td><td><span class="ch c1">17:00–01:00</span></td><td class="mt">—</td><td><span class="ch c3">17:00–01:00</span></td><td><span class="ch c4">17:00–01:00</span></td><td><span class="ch c5e">19:00–23:00</span></td></tr>
+<tr class="boost"><td class="dl">Sab</td><td><span class="sb sc">Cena</span><div class="b3" style="margin-top:3px"><i class="ti ti-flame" style="font-size:10px" aria-hidden="true"></i>3 piz. al picco</div></td><td class="mt">—</td><td><span class="ch c2">17:00–01:00</span></td><td class="mt">—</td><td><span class="ch c4">17:00–01:00</span></td><td><span class="ch c5e">19:00–23:00</span></td></tr>
+<tr class="rc"><td class="dl">Dom</td><td><span class="sb sc">Cena</span></td><td><span class="ch c1">17:00–24:00</span></td><td class="mt">—</td><td><span class="ch c3">17:00–24:00</span></td><td class="mt">—</td><td><span class="ch c5e">19:00–21:00 ✦</span></td></tr>
+</tbody></table>
+</div>
+<div style="font-size:11.5px;color:var(--color-text-secondary);margin-bottom:.9rem">✦ domenica facoltativa: P5 raggiunge le 10h settimanali se chiamato (altrimenti rimane a 8h)</div>
+<div class="hgrid" style="grid-template-columns:repeat(5,minmax(0,1fr))" id="hB"></div>
+<div class="dbox" style="margin-top:.5rem"><b>Picco venerdì: 4 pizzaioli attivi 19–23.</b> P5 non sostituisce nessuno — è un rinforzo puro nelle 4 ore di massimo fuoco. Costo aggiuntivo minimo (10h/sett) con impatto massimo sulle serate più intense.</div>
+</div>
+
+<div id="tab-C" style="display:none">
+<div class="dbox">Confronto tra i tre scenari. Con 250 pizze a servizio, ogni turno serale è un'operazione quasi industriale: la soglia non è "coprire" ma <b>sostenere il ritmo senza bruciare le persone</b>.</div>
+<div class="cgrid">
+  <div class="ccard">
+    <div class="cctitle">Solo 3 persone</div>
+    <div class="crow"><span class="clbl">Copertura</span><span class="cval warn">Parziale</span></div>
+    <div class="crow"><span class="clbl">Serate in solo</span><span class="cval warn">2/sett</span></div>
+    <div class="crow"><span class="clbl">Ven sera (250 piz.)</span><span class="cval warn">2 pizz.</span></div>
+    <div class="crow"><span class="clbl">Sab sera</span><span class="cval warn">2 pizz.</span></div>
+    <div class="crow"><span class="clbl">Dom sera</span><span class="cval warn">1 pizz.</span></div>
+    <div class="crow"><span class="clbl">Gio scrocchiarella</span><span class="cval warn">3 (manca 1)</span></div>
+    <div class="crow"><span class="clbl">P1 gestione</span><span class="cval warn">Compresso</span></div>
+    <div class="crow"><span class="clbl">Ore straord. P3</span><span class="cval warn">+6.5h/sett</span></div>
+    <div class="crow"><span class="clbl">Costo aggiuntivo</span><span class="cval ok">Zero</span></div>
+  </div>
+  <div class="ccard rec">
+    <div class="cctitle">+ P4 full-time sera <span style="font-size:10px;padding:2px 6px;background:var(--p200);color:var(--p800);border-radius:var(--border-radius-md);margin-left:4px">consigliato</span></div>
+    <div class="crow"><span class="clbl">Copertura</span><span class="cval ok">Completa</span></div>
+    <div class="crow"><span class="clbl">Serate in solo</span><span class="cval ok">0</span></div>
+    <div class="crow"><span class="clbl">Ven sera (250 piz.)</span><span class="cval ok">3 pizz.</span></div>
+    <div class="crow"><span class="clbl">Sab sera</span><span class="cval ok">2 pizz.</span></div>
+    <div class="crow"><span class="clbl">Dom sera</span><span class="cval ok">2 pizz.</span></div>
+    <div class="crow"><span class="clbl">Gio scrocchiarella</span><span class="cval ok">4 (tutti) ✓</span></div>
+    <div class="crow"><span class="clbl">P1 gestione</span><span class="cval ok">Libero di pom.</span></div>
+    <div class="crow"><span class="clbl">Ore straord.</span><span class="cval ok">Zero</span></div>
+    <div class="crow"><span class="clbl">Costo aggiuntivo</span><span class="cval mid">~40h/sett</span></div>
+  </div>
+  <div class="ccard">
+    <div class="cctitle">+ P4 + P5 extra</div>
+    <div class="crow"><span class="clbl">Copertura</span><span class="cval ok">Completa</span></div>
+    <div class="crow"><span class="clbl">Serate in solo</span><span class="cval ok">0</span></div>
+    <div class="crow"><span class="clbl">Ven sera (250 piz.)</span><span class="cval ok">4 al picco</span></div>
+    <div class="crow"><span class="clbl">Sab sera</span><span class="cval ok">3 al picco</span></div>
+    <div class="crow"><span class="clbl">Dom sera</span><span class="cval ok">2 (+ opt.)</span></div>
+    <div class="crow"><span class="clbl">Gio scrocchiarella</span><span class="cval ok">4 (tutti) ✓</span></div>
+    <div class="crow"><span class="clbl">P1 gestione</span><span class="cval ok">Libero di pom.</span></div>
+    <div class="crow"><span class="clbl">Ore straord.</span><span class="cval ok">Zero</span></div>
+    <div class="crow"><span class="clbl">Costo aggiuntivo</span><span class="cval mid">~40h + 10h</span></div>
+  </div>
+</div>
+
+<div class="stitle">Note operative</div>
+<div class="rbox">
+  <div class="rtitle"><i class="ti ti-user-check" style="font-size:13px;vertical-align:-1px;margin-right:4px" aria-hidden="true"></i>P4 full-time — cosa aspettarsi</div>
+  <div class="rbody">
+    Con 250 pizze a servizio, P4 non è un "rinforzo" — è <b>necessario strutturalmente</b>. Il contratto a 40h funziona bene perché si riempie con 5 serate da 8h (7h servizio + ~1h mise en place): stacca in orario, zero straordinari, prevedibile. Il rischio è il periodo di rodaggio: P4 deve imparare i ritmi della casa prima di essere autonomo la sera, specie il venerdì. <b>I primi 2–3 turni va affiancato</b>, non buttato da solo.
+  </div>
+</div>
+<div class="rbox">
+  <div class="rtitle"><i class="ti ti-clock" style="font-size:13px;vertical-align:-1px;margin-right:4px" aria-hidden="true"></i>P5 a chiamata — quando ha senso</div>
+  <div class="rbody">
+    La formula 19–23 è intelligente: copre esattamente il picco degli ordini (la "botta" delle 20–22), poi P4 e P1/P3 gestiscono la chiusura. Il contratto a 10h è leggero sul costo e flessibile. <b>Da testare dopo 4–6 settimane con P4</b>, una volta misurato il vero carico del venerdì e sabato. Se il forno regge con 3, P5 non serve ogni settimana — può restare "a chiamata reale" per i picchi stagionali.
+  </div>
+</div>
+<div class="rbox">
+  <div class="rtitle"><i class="ti ti-star" style="font-size:13px;vertical-align:-1px;margin-right:4px" aria-hidden="true"></i>Giovedì scrocchiarella — tutti presenti</div>
+  <div class="rbody">
+    Con P4 full-time il giovedì è automaticamente coperto (fa parte dei suoi 5 turni settimanali). La scrocchiarella richiede una persona dedicata: se P1 è il responsabile del piatto, quella persona gestisce solo lei mentre gli altri tre mandano avanti le 250 pizze standard. <b>Questa divisione dei ruoli diventa sostenibile solo con 4 persone</b> — con 3 qualcuno rischia di fare due lavori in simultanea.
+  </div>
+</div>
+</div>
+</div>
+
+<script>
+var da=[
+  {k:'c1x',l:'P1 – Responsabile',h:43,t:45,note:'pranzo + gest.'},
+  {k:'c2x',l:'P2',h:42.5,t:42,note:'pranzo + sab'},
+  {k:'c3x',l:'P3',h:40.5,t:42,note:'flessibile'},
+  {k:'c4x',l:'P4 – sera',h:40,t:40,note:'mart–sab (8h×5)'}
+];
+var db=[
+  {k:'c1x',l:'P1',h:43,t:45,note:''},
+  {k:'c2x',l:'P2',h:42.5,t:42,note:''},
+  {k:'c3x',l:'P3',h:40.5,t:42,note:''},
+  {k:'c4x',l:'P4',h:40,t:40,note:''},
+  {k:'c5x',l:'P5 extra',h:9,t:10,note:'19–23 ven/sab/dom'}
+];
+function hcard(d){
+  var diff=+(d.h-d.t).toFixed(1);
+  var pct=Math.min(Math.round(d.h/d.t*100),115);
+  var ds=diff===0?'= target':diff>0?'+'+diff+'h':diff+'h';
+  var dc=diff>0.5?'dov':diff<-0.5?'dun':'dok';
+  var bc=diff>0.5?'bov':diff<-0.5?'bun':'bok';
+  return '<div class="hcard '+d.k+'"><div style="flex:1"><div class="hlbl">'+d.l+'</div>'+
+    '<div style="display:flex;align-items:baseline;gap:3px"><span class="hnum">'+d.h+'h</span><span class="hd '+dc+'">'+ds+'</span></div>'+
+    '<div class="htgt">target: '+d.t+'h'+(d.note?' · '+d.note:'')+'</div></div>'+
+    '<div class="hbar"><div class="hbf '+bc+'" style="width:'+pct+'%"></div></div></div>';
+}
+document.getElementById('hA').innerHTML=da.map(hcard).join('');
+document.getElementById('hB').innerHTML=db.map(hcard).join('');
+function show(k){
+  ['A','B','C'].forEach(function(x){document.getElementById('tab-'+x).style.display=x===k?'':'none';});
+  document.querySelectorAll('.tbtn').forEach(function(b,i){b.classList.toggle('on',['A','B','C'][i]===k);});
+}
+</script>
